@@ -4,11 +4,11 @@
 
 int main(){
 
-	//Inatilize Random number generator
+	//Inatilize random number generator
 	srand(time(0));
 	int player, n, round;
 
-	//Generate random number between 0 to 2
+	//Generate random number between 0-2 
 	int computer = (rand() % 3);
 	int computer_win = 0;
 	int you_win = 0;
